@@ -10,3 +10,7 @@ Four questions answered with real public data. Each folder has a finished notebo
 | [Car insurance pricing](car_insurance_fair_pricing) | Can risk be priced fairly? | The strongest predictor, the no-claims score, almost certainly leaks the answer | Risk modelling, leakage testing |
 
 The data files have different licences. See each project's README before reusing them.
+
+`pip install -r requirements.txt` installs everything that the four notebooks need.
+
+Built with AI assistance (Claude).
