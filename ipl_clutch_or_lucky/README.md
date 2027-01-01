@@ -2,7 +2,8 @@
 
 A data science notebook in Python. Read `ipl_clutch_or_lucky.ipynb`; it already contains all results and charts.
 
-To run it again (about 10 to 15 minutes, because the Bayesian models are refitted several times):
+To run it again (slow: the Bayesian models are refitted several times. It took 10 to 15 minutes where it was made, but on a
+Windows laptop the first model alone had not finished after 40 minutes):
 
     pip install pandas numpy scipy scikit-learn matplotlib pyarrow jax numpyro jupyter
     jupyter notebook ipl_clutch_or_lucky.ipynb
